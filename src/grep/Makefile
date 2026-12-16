@@ -1,8 +1,8 @@
 CC = gcc
 CFLAGS = -std=c11 -Wall -Wextra -Werror
 
-TARGET = s21_grep
-SOURCE = s21_grep.c
+TARGET = bash_grep
+SOURCE = bash_grep.c
 
 all: $(TARGET)
 
